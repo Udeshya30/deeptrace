@@ -1,0 +1,22 @@
+backend/.venv/
+deeptrace-frontend/node_modules/
+deeptrace-frontend/dist/
+deeptrace-frontend/.env
+deeptrace-frontend/.env.local
+deeptrace-frontend/.env.development
+deeptrace-frontend/.env.production
+deeptrace-frontend/.env.test
+deeptrace-frontend/.DS_Store
+
+# Ignore log files and temp files
+*.log
+*.tmp
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+# Ignore IDE specific files
+.vscode/
+.idea/
+
+
